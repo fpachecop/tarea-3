@@ -20,4 +20,7 @@ El programa recorre todas las imágenes ubicadas en una carpeta de entrada y les
 Instala las dependencias con:
 
 ```bash
-pip install Pillow XlsxWriter
+pip install -r requirements.txt
+
+```bash
+python main.py
