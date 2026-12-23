@@ -21,6 +21,10 @@ Instala las dependencias con:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Ejecuta el script principal con:
 
 ```bash
 python main.py
+```
